@@ -1,0 +1,184 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #f5f4f0;
+  font-family: "Open Sans", sans-serif;
+
+  /* REMOVIDO: height: 3279px fixo */
+  min-height: 100vh; /* Opcional: garante que o body ocupe ao menos a tela toda */
+  padding: 40px 0; /* Dá um respiro nas extremidades superior e inferior */
+}
+
+ul {
+  margin-bottom: 20px;
+}
+
+ul > li {
+  margin-left: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: #0c51a7;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+footer {
+  text-align: center;
+  color: #333333;
+  font-size: 16px;
+}
+
+/* Container Principal */
+.main-cont {
+  display: flex;
+  flex-direction: column;
+  width: 1120px;
+  max-width: 100%; /* Boa prática para não quebrar em telas menores */
+  /* REMOVIDO: height: 3054px */
+}
+
+.head-cont {
+  width: 100%;
+  /* Deixamos a altura se adaptar ao texto ou usamos min-height */
+  min-height: 79px;
+}
+
+.title {
+  margin: 10px;
+}
+
+.title > p {
+  text-transform: uppercase;
+  color: #e1624f;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.title > h2 {
+  color: #1b1b1b;
+  font-size: 36px;
+}
+/* Seção de Imagem Principal */
+.img-cont {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+
+  width: 100%;
+  /* REMOVIDO: height: 729px fixo */
+}
+
+.img-cont > img {
+  width: 100%; /* Ocupa a largura total do container */
+  height: auto; /* Mantém a proporção da imagem sem esticar */
+  max-height: 660px; /* Limita a altura máxima se desejar */
+  object-fit: cover;
+  border-radius: 28px;
+  display: block;
+}
+
+.img-cont > p {
+  color: #333333;
+  font-size: 16px;
+  font-style: italic;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 36px 0;
+  background-color: #d9d9d9;
+}
+
+#desc-name {
+  color: #e1624f;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.Descript-cont > h2 {
+  color: #1b1b1b;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* Seção do Conteúdo */
+.section-cont {
+  gap: 64px;
+
+  width: 100%;
+  /* REMOVIDO: height: 2020px */
+}
+
+.desc-imgs {
+  font-weight: normal;
+  font-size: 16px;
+  color: #333333;
+  margin-bottom: 10px;
+}
+
+/* Bloco de Descrição / Texto */
+.Descript-cont {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+  width: 100%;
+  /* REMOVIDO: height: 164px (era isso que fazia o texto vazar!) */
+  min-height: 164px; /* Se quiser garantir uma altura mínima, use min-height */
+}
+
+/*Lista de pontos turisticos*/
+.List-imgs-cont {
+  width: 100%;
+}
+
+.img1-cont {
+  display: flex;
+  flex-direction: column;
+  min-height: 522px;
+}
+
+.img1-cont > img {
+  border-radius: 28px;
+  object-fit: cover;
+  height: 350px;
+}
+
+.descript-img {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#casais > a {
+  color: #e95e10;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#familia > a {
+  color: #e5245e;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#orç > a {
+  color: #591b98;
+  font-size: 16px;
+  font-weight: bold;
+}
